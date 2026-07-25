@@ -76,7 +76,7 @@ namespace Export2CSV
             // AddBottomButton doesn't take a click callback itself - it just returns a
             // MainBottomButton wrapping a normal UnityEngine.UI.Button, so we hook up
             // the click handler ourselves.
-            var hudButton = HUD.Instance.AddBottomButton("Mods", "Export", "Export your company's sales data as a CSV file", icon);
+            var hudButton = HUD.Instance.AddBottomButton("Mods", "MainExport2CSV", "MainExport2CSVDesc", icon);
             hudButton.Button.onClick.AddListener(OnExportButtonClicked);
         }
 
