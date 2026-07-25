@@ -1,13 +1,13 @@
 # Export2CSV
 
-A [Software Inc](https://store.steampowered.com/app/362620) mod that adds an **Export** button to the main HUD, giving you a CSV snapshot of your company's entire product catalog, pre-selected and ready to copy — paste it into Excel, Google Sheets, or any text editor.
+A [Software Inc](https://store.steampowered.com/app/362620) mod that adds an **Export** button to the main HUD, giving you a CSV snapshot of your company's entire product catalog, pre-selected and ready to copy - paste it into Excel, Google Sheets, or any text editor.
 
 ## Features
 
-- **One-click export** — adds an "Export" button to the main HUD (bottom bar), available any time you're in an active game. Click again (or use the window's own close button) to dismiss it.
-- **No file writes** — the CSV is shown in a read-only text box for you to copy, rather than written to disk. This means the mod doesn't require `GiveMeFreedom` and stays eligible for the Steam Workshop.
-- **Full catalog snapshot** — every product currently owned by your company (`GameSettings.Instance.MyCompany.Products`) is included in a single export, one row per product.
-- **Pure source, no XML** — the whole UI is built from code (`WindowManager.Spawn*`), with no compiled DLL or XML mod files required, so it can be uploaded to the Steam Workshop as source.
+- **One-click export** - adds an "Export" button to the main HUD (bottom bar), available any time you're in an active game. Click again (or use the window's own close button) to dismiss it.
+- **No file writes** - the CSV is shown in a read-only text box for you to copy, rather than written to disk. This means the mod doesn't require `GiveMeFreedom` and stays eligible for the Steam Workshop.
+- **Full catalog snapshot** - every product currently owned by your company (`GameSettings.Instance.MyCompany.Products`) is included in a single export, one row per product.
+- **Pure source, no XML** - the whole UI is built from code (`WindowManager.Spawn*`), with no compiled DLL or XML mod files required, so it can be uploaded to the Steam Workshop as source.
 
 ## Usage
 
@@ -39,7 +39,7 @@ Each export produces one header row followed by one row per product in your comp
 | `Refunds` | Total refunds over the product's lifetime. |
 | `InStock` | Physical copies currently in stock. |
 | `InStorage` | Physical copies sitting on warehouse pallets, not yet picked up by couriers. |
-| `HasSequel` | `Yes`/`No` — whether the product has a sequel. |
+| `HasSequel` | `Yes`/`No` - whether the product has a sequel. |
 
 All numeric fields are formatted with `InvariantCulture`, so decimals always use `.` regardless of your system locale, and every text field is quoted/escaped to stay CSV-safe.
 
@@ -52,10 +52,10 @@ All numeric fields are formatted with `InvariantCulture`, so decimals always use
 
 Planned features, roughly in priority order:
 
-- [x] **Marketing column** — surface the same value the in-game product page shows for "Marketing" (via `product.GetAwareness()` and `SoftwareType.GetAwarenessLabel(...)`; the `product.Marketing` field itself always returns 0).
-- [x] **InStorage column** — pull the count of pallets sitting in the warehouse, not yet picked up by couriers, via `GameSettings.Instance.GetPrintsInStorage(product, false)`.
-- [ ] **Toggleable columns** — let the player choose which columns are included in the export via the export window UI.
-- [ ] **Export All Products page** — add an export option covering the game's full "All Products" market view, not just the player's own catalog.
+- [x] **Marketing column** - surface the same value the in-game product page shows for "Marketing" (via `product.GetAwareness()` and `SoftwareType.GetAwarenessLabel(...)`; the `product.Marketing` field itself always returns 0).
+- [x] **InStorage column** - pull the count of pallets sitting in the warehouse, not yet picked up by couriers, via `GameSettings.Instance.GetPrintsInStorage(product, false)`.
+- [ ] **Toggleable columns** - let the player choose which columns are included in the export via the export window UI.
+- [ ] **Export All Products page** - add an export option covering the game's full "All Products" market view, not just the player's own catalog.
 
 ## Installation
 

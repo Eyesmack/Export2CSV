@@ -1,0 +1,4 @@
+Name        Export2CSV
+Description "A simple mod that adds an Export button to the main HUD, giving you a CSV snapshot of your company's entire product catalog, pre-selected and ready to copy - paste it into Excel, Google Sheets, or any text editor."
+Author      Eyesmack
+Version     0.3.0
